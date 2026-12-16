@@ -1,7 +1,7 @@
 /* 한글은 부산단디명조(부산광역시 전용서체, 한글 2350자만 추려 담음), 영문은 Helvetica */
 @font-face {
   font-family: "Busan Dandi Myeongjo";
-  src: url("fonts/BusanDandiMyeongjoM.woff2?v=20261216e") format("woff2");
+  src: url("fonts/BusanDandiMyeongjoM.woff2?v=20261216f") format("woff2");
   font-weight: 400;
   font-display: swap;
   unicode-range: U+1100-11FF, U+3000-303F, U+3130-318F, U+AC00-D7AF;
@@ -9,7 +9,7 @@
 
 @font-face {
   font-family: "Busan Dandi Myeongjo";
-  src: url("fonts/BusanDandiMyeongjoB.woff2?v=20261216e") format("woff2");
+  src: url("fonts/BusanDandiMyeongjoB.woff2?v=20261216f") format("woff2");
   font-weight: 700;
   font-display: swap;
   unicode-range: U+1100-11FF, U+3000-303F, U+3130-318F, U+AC00-D7AF;
@@ -30,7 +30,7 @@
 
 body {
   margin: 0;
-  background: var(--bg) url("images/dots.svg?v=20261216e");
+  background: var(--bg) url("images/dots.svg?v=20261216f");
   color: var(--text);
   font-family: Helvetica, "Helvetica Neue", Arial, "Busan Dandi Myeongjo", "Apple SD Gothic Neo", sans-serif;
   line-height: 1.7;
@@ -141,11 +141,11 @@ h2 {
 
 /* 배경 그림이 깔린 페이지 머리 영역 */
 .hero {
-  background: url("images/collision.svg?v=20261216e") center / cover no-repeat;
+  background: url("images/collision.svg?v=20261216f") center / cover no-repeat;
 }
 
 .hero-tombs {
-  background-image: linear-gradient(rgba(12, 44, 98, 0.2), rgba(12, 44, 98, 0.55) 65%, #0c2c62), url("images/gyeongju-tumuli.jpg?v=20261216e");
+  background-image: linear-gradient(rgba(12, 44, 98, 0.2), rgba(12, 44, 98, 0.55) 65%, #0c2c62), url("images/gyeongju-tumuli.jpg?v=20261216f");
   background-position: center 60%;
 }
 
@@ -155,18 +155,23 @@ h2 {
   padding: 72px 16px 40px;
 }
 
-/* Home: 왼쪽에 이름, 오른쪽에 TPC event display */
+/* Home: 이름 아래에 TPC event display */
 .hero-home {
   background: none;
 }
 
 .hero-home .hero-inner {
-  max-width: 1000px;
-  padding: 40px 16px 24px;
+  max-width: 1040px;
+  padding: 56px 16px 8px;
   display: grid;
-  grid-template-columns: 1fr minmax(0, 440px);
-  gap: 32px;
-  align-items: center;
+  gap: 28px;
+}
+
+/* 이름은 본문과 같은 폭에 맞추고, 그림은 그보다 넓게 */
+.hero-home .hero-inner > div {
+  width: 100%;
+  max-width: 728px;
+  margin: 0 auto;
 }
 
 .hero-home img {
@@ -255,11 +260,6 @@ footer {
 
   .hero-home h1 {
     font-size: 2.3rem;
-  }
-
-  .hero-home .hero-inner {
-    grid-template-columns: 1fr;
-    gap: 16px;
   }
 
   .hero h1 span {
