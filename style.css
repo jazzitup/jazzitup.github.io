@@ -155,8 +155,24 @@ h2 {
   padding: 72px 16px 40px;
 }
 
+/* Home: 왼쪽에 이름, 오른쪽에 TPC event display */
+.hero-home {
+  background: none;
+}
+
 .hero-home .hero-inner {
-  padding: 140px 16px 56px;
+  max-width: 1000px;
+  padding: 40px 16px 24px;
+  display: grid;
+  grid-template-columns: 1fr minmax(0, 440px);
+  gap: 32px;
+  align-items: center;
+}
+
+.hero-home img {
+  width: 100%;
+  height: auto;
+  display: block;
 }
 
 .hero-tombs .hero-inner {
@@ -239,6 +255,11 @@ footer {
 
   .hero-home h1 {
     font-size: 2.3rem;
+  }
+
+  .hero-home .hero-inner {
+    grid-template-columns: 1fr;
+    gap: 16px;
   }
 
   .hero h1 span {
